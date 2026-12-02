@@ -8,7 +8,6 @@ import net.minecraft.client.model.geom.ModelLayers;
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
 import net.minecraft.client.renderer.entity.MobRenderer;
 import net.minecraft.client.renderer.entity.layers.CrossedArmsItemLayer;
-import net.minecraft.client.renderer.entity.layers.CustomHeadLayer;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.Entity;
 
@@ -18,7 +17,6 @@ public class TheNitwitchRenderer<T extends TheNitwitch> extends MobRenderer {
 
 	public TheNitwitchRenderer(EntityRendererProvider.Context context) {
 		super(context, new TheNitwitchModel(context.bakeLayer(ModelLayers.WITCH)), 0.5F);
-		this.addLayer(new CustomHeadLayer(this, context.getModelSet(), context.getItemInHandRenderer()));
 		this.addLayer(new CrossedArmsItemLayer(this, context.getItemInHandRenderer()));
 	}
 
